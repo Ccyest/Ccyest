@@ -5,7 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://yichizhang.dev">yichizhang.dev</a> &nbsp;&bull;&nbsp;
+  I write about LLM inference on my blog, <strong><a href="https://yichizhang.dev/">yichizhang.dev</a></strong>.
+</p>
+
+<p align="center">
   <a href="https://x.com/YichiZ03">X (@YichiZ03)</a> &nbsp;&bull;&nbsp;
   <a href="https://www.linkedin.com/in/yichi-zhang2003/">LinkedIn</a> &nbsp;&bull;&nbsp;
   <a href="mailto:easonzhang602@gmail.com">Email</a>
